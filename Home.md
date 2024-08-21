@@ -25,7 +25,3 @@ Criar um serviço que permita o time de operação realizar manutenção nos pro
 - As funcionalidades de consulta de produtos disponíveis e extrato devem suportar um grande volume de requisições e manter baixo tempo de resposta, abaixo de 100ms
 - Documentação de como executar a aplicação
 - Documentação de como utilizar a aplicação
-
-### Entregáveis:
-
-- Códido do Projeto: Link do GitHub ou Link do Bitbucket
